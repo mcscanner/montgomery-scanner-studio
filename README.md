@@ -1,13 +1,11 @@
-# Montgomery County Scanner Studio
+# Scannerland — Radio Programming Studio
 
-A free static website starter for organizing verified scanner channels.
+Community preview: channel planning, local bulk-paste parsing, search/filter, and CSV export.
 
-## Publish free with GitHub Pages
-1. Upload `index.html` to the repository root.
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Choose branch `main` and folder `/ (root)`, then Save.
-5. Wait for the published URL shown on the Pages settings screen.
+**This version does not directly program a radio.** The Baofeng DM-32UV serial protocol, codeplug format, and safe write procedure are not yet independently validated. The Program to Radio control is intentionally disabled. CSV is a planning export, not a Baofeng CPS codeplug.
 
-## Important limitations
-This browser-based channel organizer and visual demo does not receive RF audio, decode P25, track trunked systems, or program the Baofeng DM-32UV. Those functions require verified hardware/protocol support and compatible software. Frequencies should be independently verified before being added.
+For DM-32UV, use a two-pin K1-style programming cable (USB to Windows; two-pin to radio). The battery USB-C port is for charging. Use official Baofeng CPS and read/save an untouched backup before writing. Official downloads: https://www.baofengradio.com/pages/download/
+
+Paste only information you are permitted to use. Scannerland does not log in to RadioReference or bypass access controls. Verify frequencies, modes, licensing, and permitted use. GPS, P25 trunk tracking, and encrypted reception are not claimed.
+
+Not affiliated with Baofeng or RadioReference.
